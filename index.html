@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mateus Flores Cadillo | Ingeniero DevOps</title>
+<meta name="description" content="Portafolio de Mateus Flores Cadillo, Ingeniero DevOps en Santiago de Chile: CI/CD con GitLab, automatización de infraestructura, contenedores y DevSecOps.">
+<meta property="og:title" content="Mateus Flores Cadillo | Ingeniero DevOps">
+<meta property="og:description" content="CI/CD con GitLab, automatización de infraestructura, contenedores y DevSecOps.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta name="theme-color" content="#0f1419">
+<style>
+  :root {
+    --bg:#f7f9fb; --surface:#ffffff; --text:#14202b; --muted:#5a6978; --accent:#0b6bcb;
+    --accent-soft:#e6f0fb; --line:#dde4ec; --code:#eef2f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#0e1318; --surface:#161d25; --text:#e8eef4; --muted:#9aa8b6; --accent:#5ab0f0;
+      --accent-soft:#14273a; --line:#26313c; --code:#1b242e;
+    }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+  a { color:var(--accent); }
+  .skip { position:absolute; left:-999px; }
+  .skip:focus { left:12px; top:12px; background:var(--surface); padding:8px 12px; border-radius:8px; z-index:20; }
+
+  nav { position:sticky; top:0; z-index:10; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  nav .in { max-width:900px; margin:0 auto; padding:12px 20px; display:flex; gap:20px; flex-wrap:wrap; align-items:center; }
+  nav .brand { font-weight:700; margin-right:auto; color:var(--text); text-decoration:none; }
+  nav a.l { color:var(--muted); text-decoration:none; font-size:.92rem; }
+  nav a.l:hover { color:var(--accent); }
+
+  .wrap { max-width:900px; margin:0 auto; padding:56px 20px 72px; }
+  .hero h1 { margin:0 0 6px; font-size:clamp(2rem,5vw,2.8rem); line-height:1.15; }
+  .hero .role { margin:0 0 18px; color:var(--accent); font-weight:600; font-size:1.1rem; }
+  .hero .lead { margin:0 0 24px; max-width:680px; color:var(--muted); font-size:1.05rem; }
+  .btns a { display:inline-block; margin:0 10px 10px 0; padding:10px 18px; border-radius:10px; text-decoration:none; font-weight:600; font-size:.95rem; border:1px solid var(--line); color:var(--text); background:var(--surface); }
+  .btns a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btns a:hover { border-color:var(--accent); }
+
+  .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin-top:36px; }
+  .fact { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .fact .n { font-size:1.7rem; font-weight:700; color:var(--accent); line-height:1.1; }
+  .fact .d { color:var(--muted); font-size:.9rem; margin-top:4px; }
+
+  section { margin-top:56px; scroll-margin-top:70px; }
+  h2 { margin:0 0 18px; font-size:1.35rem; }
+  h2::after { content:""; display:block; width:40px; height:3px; background:var(--accent); border-radius:2px; margin-top:8px; }
+
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; margin-bottom:16px; }
+  .card h3 { margin:0; font-size:1.08rem; }
+  .meta { color:var(--muted); font-size:.9rem; margin:2px 0 12px; }
+  .card ul { margin:0; padding-left:20px; }
+  .card li { margin-bottom:7px; }
+  .m { color:var(--accent); font-weight:700; }
+  code { background:var(--code); padding:1px 6px; border-radius:5px; font-size:.9em; }
+
+  .case dl { margin:0; display:grid; grid-template-columns:110px 1fr; gap:10px 16px; }
+  .case dt { font-weight:700; color:var(--accent); }
+  .case dd { margin:0; }
+  @media (max-width:560px) { .case dl { grid-template-columns:1fr; gap:2px; } .case dd { margin-bottom:10px; } }
+
+  .two { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .two .card { margin:0; }
+  .two h3 { margin-bottom:6px; }
+  .two p { margin:0; color:var(--muted); font-size:.95rem; }
+
+  .group { margin-bottom:18px; }
+  .group h3 { margin:0 0 8px; font-size:.82rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag { background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:4px 13px; font-size:.88rem; }
+  .tag.core { background:var(--accent-soft); border-color:var(--accent); color:var(--accent); font-weight:600; }
+
+  .contact { text-align:center; }
+  .contact p { color:var(--muted); max-width:520px; margin:0 auto 18px; }
+  footer { margin-top:48px; text-align:center; color:var(--muted); font-size:.85rem; }
+
+  @media print { nav, .btns { display:none; } body { background:#fff; color:#000; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<nav aria-label="Navegación principal">
+  <div class="in">
+    <a class="brand" href="#top">Mateus Flores</a>
+    <a class="l" href="#experiencia">Experiencia</a>
+    <a class="l" href="#caso">Caso</a>
+    <a class="l" href="#enfoque">Enfoque</a>
+    <a class="l" href="#skills">Habilidades</a>
+    <a class="l" href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+<header class="hero" id="top">
+  <h1>Mateus Flores Cadillo</h1>
+  <p class="role">Ingeniero DevOps | CI/CD | Automatización | DevSecOps</p>
+  <p class="lead">Diseño pipelines y automatizaciones que reducen trabajo manual y errores. Experiencia en GitLab CI/CD con templates reutilizables, contenedores, infraestructura como código y seguridad integrada en el ciclo de entrega. Santiago, Chile.</p>
+  <div class="btns">
+    <a class="primary" href="mailto:m.florescadillo@gmail.com">Escríbeme</a>
+    <a href="https://www.linkedin.com/in/mateus-florescadillo" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://gitlab.com/mateuskey" target="_blank" rel="noopener">GitLab</a>
+    <a href="https://github.com/mateuskey" target="_blank" rel="noopener">GitHub</a>
+  </div>
+
+  <div class="facts" aria-label="Datos destacados">
+    <div class="fact"><div class="n">Horas a minutos</div><div class="d">Creación de repositorios con pipelines parametrizados</div></div>
+    <div class="fact"><div class="n">50</div><div class="d">Hallazgos de seguridad (SAST) corregidos en código</div></div>
+    <div class="fact"><div class="n">~50</div><div class="d">Instancias SQL Server con verificación de respaldos automatizada</div></div>
+  </div>
+</header>
+
+<section id="experiencia">
+  <h2>Experiencia</h2>
+
+  <div class="card">
+    <h3>Ingeniero de Automatización | PowerBE / Arauco</h3>
+    <div class="meta">Julio 2026 a la fecha</div>
+    <ul>
+      <li>Automatizaciones en producción con Ansible Automation Platform sobre cientos de servidores Windows y Linux.</li>
+      <li>Auto-remediación con Event-Driven Ansible integrada a Datadog y PRTG, que repone servicios críticos sin intervención de operaciones.</li>
+      <li>Verificación diaria de respaldos en <span class="m">~50 instancias SQL Server</span>, antes un control manual.</li>
+      <li>Corrección de <span class="m">50 hallazgos de seguridad</span> detectados por Veracode (SAST) y habilitación del análisis en pipelines de GitHub Actions.</li>
+      <li>Scripts en Python y PowerShell con Microsoft Graph y APIs de Microsoft 365.</li>
+      <li>Trabajo con equipos de DBA, Seguridad e Infraestructura en Chile y Brasil: requerimientos, estimación y documentación técnica.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>DevOps Engineer | Jira Cloud Administrator | Banco Itaú</h3>
+    <div class="meta">Agosto 2022 a Marzo 2026</div>
+    <ul>
+      <li>Pipelines parametrizados en GitLab CI/CD, con lógica reutilizable mediante <code>include</code> y <code>extends</code>, para automatizar la creación de repositorios.</li>
+      <li>Primeros <span class="m">CI/CD Components</span>, migrando lógica de templates hacia componentes reutilizables.</li>
+      <li>Automatización con Terraform, Python y Bash sobre AWS, Docker, Kubernetes (EKS) y Helm.</li>
+      <li>Administración del ecosistema Atlassian: Jira Cloud, Confluence, ScriptRunner, Automation for Jira, eazyBI y Xray.</li>
+      <li>Presentación de avances técnicos a stakeholders internacionales, en inglés.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>SRE Trainee | Equifax</h3>
+    <div class="meta">Enero 2022 a Marzo 2022</div>
+  </div>
+</section>
+
+<section id="caso">
+  <h2>Caso: repositorios en minutos, no en horas</h2>
+  <div class="card case">
+    <dl>
+      <dt>Situación</dt>
+      <dd>Crear un repositorio nuevo era un proceso manual que tomaba horas, con errores de configuración y retrasos en el onboarding de los equipos.</dd>
+      <dt>Acción</dt>
+      <dd>Diseñé pipelines parametrizados en GitLab CI/CD que crean el repositorio con su configuración estándar según la tecnología (microservicios, EKS, API Connect, ACE12, bases de datos). La lógica común se reutilizó con <code>include</code> y <code>extends</code>, y después empezamos a llevarla a CI/CD Components.</dd>
+      <dt>Resultado</dt>
+      <dd>El tiempo de creación bajó <span class="m">de horas a minutos</span>, se redujeron los errores manuales y los equipos nuevos pudieron partir más rápido.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="enfoque">
+  <h2>Cómo trabajo</h2>
+  <div class="two">
+    <div class="card"><h3>Estandarizar antes que repetir</h3><p>Si un paso se hace más de dos veces, lo convierto en un template o componente versionado, para que los equipos lo consuman sin copiar y pegar.</p></div>
+    <div class="card"><h3>Seguridad dentro del pipeline</h3><p>Escaneo, revisión de hallazgos y corrección en código como parte del flujo normal, no como una revisión al final.</p></div>
+    <div class="card"><h3>Apoyo a las células de desarrollo</h3><p>Resuelvo incidencias de pipelines y documento runbooks para que el equipo avance sin depender de una sola persona.</p></div>
+    <div class="card"><h3>Medir el resultado</h3><p>Cada automatización se justifica con un número: tiempo ahorrado, errores evitados o hallazgos cerrados.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Habilidades técnicas</h2>
+  <div class="group"><h3>CI/CD y control de versiones</h3>
+    <div class="tags"><span class="tag core">GitLab CI/CD</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">Azure DevOps</span></div></div>
+  <div class="group"><h3>IaC y automatización</h3>
+    <div class="tags"><span class="tag core">Terraform</span><span class="tag">Ansible</span><span class="tag">Ansible Automation Platform</span><span class="tag">Event-Driven Ansible</span></div></div>
+  <div class="group"><h3>Contenedores y orquestación</h3>
+    <div class="tags"><span class="tag core">Docker</span><span class="tag core">Kubernetes</span><span class="tag core">Helm</span></div></div>
+  <div class="group"><h3>Cloud</h3>
+    <div class="tags"><span class="tag">AWS (EKS)</span><span class="tag">Azure</span></div></div>
+  <div class="group"><h3>Seguridad y monitoreo</h3>
+    <div class="tags"><span class="tag core">Veracode (SAST)</span><span class="tag">Datadog</span><span class="tag">PRTG</span></div></div>
+  <div class="group"><h3>Lenguajes</h3>
+    <div class="tags"><span class="tag">Python</span><span class="tag">Bash</span><span class="tag">PowerShell</span><span class="tag">SQL</span></div></div>
+</section>
+
+<section id="formacion">
+  <h2>Formación e idiomas</h2>
+  <div class="card">
+    <h3>Ingeniería en Computación e Informática</h3>
+    <div class="meta">Universidad Andrés Bello, Santiago | 2015 a 2021</div>
+    <div>Scrum Foundation Professional Certificate (SFPC), 2020</div>
+  </div>
+  <div class="tags"><span class="tag">Español nativo</span><span class="tag">Portugués nativo</span><span class="tag">Inglés avanzado</span></div>
+</section>
+
+<section id="contacto" class="contact">
+  <h2 style="display:inline-block">Contacto</h2>
+  <p>Si buscas a alguien para estandarizar pipelines, automatizar operaciones o reforzar la seguridad en CI/CD, conversemos.</p>
+  <div class="btns">
+    <a class="primary" href="mailto:m.florescadillo@gmail.com">m.florescadillo@gmail.com</a>
+    <a href="https://www.linkedin.com/in/mateus-florescadillo" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<footer>Mateus Flores Cadillo | Santiago, Chile</footer>
+
+</main>
+</body>
+</html>
